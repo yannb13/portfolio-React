@@ -40,18 +40,18 @@ export default function Home() {
                                 <div className="card-body">
                                     <h3 className="h5">Mes compétences</h3>
                                     {[
-                                        ["HTML5", value: 50, color:"danger"],
-                                        ["CSS", value: 80, color: "primary"],
-                                        ["JavaScript", value: 70, color: "warning"],
-                                        ["PHP", value:60, color:"success"],
-                                        ["React", value: 50, color: "info"],
-                                    ].map(([label, val]) => (
+                                        {label: "HTML5", value: 50, color: "danger"},
+                                        {label: "CSS", value: 80, color: "primary"},
+                                        {label: "JavaScript", value: 70, color: "warning"},
+                                        {label: "PHP", value:60, color: "success"},
+                                        {label: "React", value: 50, color: "info"},
+                                    ].map(({ label, value, color }) => (
                                         <div key={label} className="mb-3">
                                             <div className="d-flex justify-content-between">
-                                                <span>{label}</span><span className="text-muted">{val}%</span>
+                                                <span>{label}</span><span className="text-muted">{value}%</span>
                                             </div>
                                             <div className="progress" role="progressbar" aria-label={label}>
-                                                <div className="progress-bar" style={{width: `${val}%`}}/>
+                                                <div className={`progress-bar bg-${color}`} style={{ width: `${value}%` }}/>
                                             </div>
                                         </div>
                                     ))}

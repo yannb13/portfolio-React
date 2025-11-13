@@ -21,7 +21,7 @@ export default function Portfolio() {
                                 <div className="card-body d-flex flex-column">
                                     <h3 className="h5">{p.title}</h3>
                                     <p className="text-muted small">Réalisé avec {p.tech}</p>
-                                    <a href="#" className="btn btn-primary mt-auto" rel="nofollow">Voir le site</a>
+                                    <button type="button" className="btn btn-primary mt-auto">Voir le site</button>
                                 </div>
                             </div>
                         </div>

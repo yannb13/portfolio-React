@@ -7,7 +7,7 @@ export default function Home() {
         let ignore = false;
         fetch("https://api.github.com/users/github-john-doe")
             .then((r) => (r.ok ? r.json() : Promise.reject()))
-            .then((data) => { if (!ignore) sethGh(data); })
+            .then((data) => { if (!ignore) setGh(data); })
             .catch(() => setGh(null));
         return () => {ignore = true;};
     }, []);
@@ -40,11 +40,11 @@ export default function Home() {
                                 <div className="card-body">
                                     <h3 className="h5">Mes compétences</h3>
                                     {[
-                                        ["HTML5", 50],
-                                        ["CSS", 80],
-                                        ["JavaScript", 70],
-                                        ["PHP", 60],
-                                        ["React", 50],
+                                        ["HTML5", value: 50, color:"danger"],
+                                        ["CSS", value: 80, color: "primary"],
+                                        ["JavaScript", value: 70, color: "warning"],
+                                        ["PHP", value:60, color:"success"],
+                                        ["React", value: 50, color: "info"],
                                     ].map(([label, val]) => (
                                         <div key={label} className="mb-3">
                                             <div className="d-flex justify-content-between">

@@ -1,7 +1,8 @@
+//page Accueil //
 import React, { useEffect, useState } from "react";
 
 export default function Home() {
-  // --------- Compétences ----------
+  // Compétences //
   const skills = [
     { label: "HTML",      value: 50, color: "danger"  },
     { label: "CSS",       value: 80, color: "info" },
@@ -10,7 +11,7 @@ export default function Home() {
     { label: "React",      value: 50, color: "primary"    },
   ];
 
-  // --------- Données GitHub pour la modale ----------
+  // modale //
   const username = "github-john-doe";
   const [gh, setGh] = useState(null);
 
@@ -45,7 +46,7 @@ export default function Home() {
 
   return (
     <>
-      {/* ===== HERO ===== */}
+      {/* HERO */}
       <section
         className="hero d-flex align-items-center justify-content-center text-center text-white" style={{ backgroundImage: "url('/images/hero-bg.jpg')", backgroundSize: "cover", backgroundPosition: "center", height: "100vh",}}>
         <div>
@@ -55,11 +56,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ===== À PROPOS + COMPÉTENCES ===== */}
+      {/* À propos + compétences */}
       <section className="py-5">
         <div className="container">
           <div className="row g-4">
-            {/* À propos : image AU-DESSUS du texte sur tous les écrans */}
+            {/* À propos : imageau au dessus du texte sur tous les écrans */}
             <div className="col-12 col-lg-6">
               <div className="card shadow-sm h-100">
                 <div className="card-body">
@@ -105,7 +106,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ===== MODALE (intégrée à Home) ===== */}
+      {/* MODALE (intégrée à Home) */}
       <div className="modal fade" id="aboutModal" tabIndex={-1} aria-labelledby="aboutModalLabel" aria-hidden="true">
         <div className="modal-dialog modal-lg modal-dialog-centered">
           <div className="modal-content bg-dark text-light">

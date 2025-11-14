@@ -1,14 +1,15 @@
+//page mentions légales//
 import { useEffect } from "react";
 
 export default function Legal() {
     useEffect(() => {
-        // Ajoute <meta name="robots" content="noindex">
+        // Ajoute <meta name="robots" content="noindex">//
         const meta = document.createElement("meta");
         meta.name = "robots";
         meta.content = "noindex";
         document.head.appendChild(meta);
 
-        // Nettoyage au démontage
+        // Nettoyage au démontage//
         return () => {
             if (meta.parentNode) {
                 meta.parentNode.removeChild(meta);
@@ -19,6 +20,7 @@ export default function Legal() {
     return (
         <section className="py-5">
             <div className="container">
+                {/*Titre de la page*/}
                 <h2 className="text-center mb-1">Mentions légales</h2>
                 <div className="divider mx-auto"></div>
 

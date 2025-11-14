@@ -1,5 +1,7 @@
+//page portfolio//
 export default function Portfolio() {
-  const projects = [
+  //liste des projets affichés//
+    const projects = [
     {
       title: "Fresh Food",
       tech: "PHP · MySQL",
@@ -43,6 +45,7 @@ export default function Portfolio() {
             {/* bannière plein largeur */}
             <div className="portfolio-banner" style={{ backgroundImage: "url('/images/banner.jpg')" }} aria-hidden="true"/>
             <div className="container py-5">
+                {/*En-tête de section: titre */}
                 <h2 className="text-center mb-1">Portfolio</h2>
                 <div className="title-divider mx-auto mb-3"></div>
                 <p className="text-center text-muted mb-5">
@@ -54,7 +57,7 @@ export default function Portfolio() {
                         <div className="col" key={i}>
                             <div className="card portfolio-card h-100">
                                 <img src={p.img} alt={p.title} className="card-img-top" onError={(e) => {
-                                    // fallback si image manquante
+                                    // fallback si image manquante //
                                     e.currentTarget.src = `https://picsum.photos/seed/p${i}/600/400`; }}
                                 />
                                 <div className="card-body d-flex flex-column">

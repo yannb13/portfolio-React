@@ -1,16 +1,21 @@
+//Composant nav //
 import { NavLink } from "react-router-dom";
 
 export default function Nav() {
     return (
         <header className="border-bottom sticky-top bg-dark">
+            {/*barre de navigation (bootstrap) */}
             <nav className="navbar navbar-expand-lg navbar-dark container">
-                <span className="navbar-brand fw-bold">JOHN DOE</span>
+                {/*titre du site */}
+                <span className="navbar-brand fw-bold">Mon portfolio</span>
+                {/*bouton burger (mobile) */}
                 <button className="navbar-toggler" 
                     type="button" 
                     data-bs-toggle="collapse" 
                     data-bs-target="#mainNav">
                     <span className="navbar-toggler-icon"></span>    
                 </button>
+                {/*menu principal */}
                 <div id="mainNav" className="collapse navbar-collapse">
                     <ul className="navbar-nav ms-auto text-uppercase">
                         <li className="nav-item"><NavLink end to="/" className="nav-link px-3">Home</NavLink></li>

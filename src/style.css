@@ -11,8 +11,8 @@ body{
 
 .hero {
     min-height: 70vh;
-    background: linear-gradient(var(--overlay), var(--overlay)),
-    url("https://images.unsplash.com/photos-1519389950473-47ba0277781c?q=80&w=1800&auto=format&fit=crop") center/cover no-repeat;
+    background: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)),
+    url("/public/images/hero-bg.jpg") center/cover no-repeat;
 }
 
 .divider {
@@ -21,6 +21,20 @@ body{
     background: var(--bs-primary);
     border-radius: 999px;
     margin: .25rem 0 1.25rem; 
+}
+.title-divider{
+    height: 4px;
+    width: 100%;
+    background-color: #0d6efd;
+    margin: 8px 0 20px;
+    border-radius: 3px;
+}
+.progress-thin{
+    height: 10px;
+    border-radius: 8px;
+}
+.progress-thin .progress-bar{
+    border-radius: 8px;
 }
 
 .banner {
@@ -68,4 +82,143 @@ footer .footer-link:hover {
 @media (max-width: 575.98px) {
     .hero {min-height: 55vh;}
     .navbar-brand { font-size: 1rem; }
+}
+/* barre bleue sous les titres */
+.title-divider {
+  height: 4px;
+  width: 60%;
+  max-width: 320px;
+  background-color: #0d6efd;
+  margin: 10px auto 24px;
+  border-radius: 3px;
+}
+
+/* icône au-dessus du titre */
+.service-icon {
+  font-size: 3rem;      /* ~48px */
+  line-height: 1;
+}
+
+/* Card + effet hover demandé */
+.service-card {
+  transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease;
+  border-radius: .75rem;                /* coins doux */
+}
+
+.service-card:hover {
+  background-color: #efefef;            /* demandé */
+  box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.08); /* légère ombre */
+}
+
+/* Optionnel : petit lift au survol (à retirer si tu n'en veux pas) */
+.service-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Ajuste l’espacement sur petits écrans si besoin */
+@media (max-width: 576px) {
+  .service-icon { font-size: 2.5rem; }
+}
+
+/* ===== BANNIÈRE ===== */
+.services-banner {
+  width: 100%;
+  height: 300px; /* ajuste selon ta maquette */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ===== TITRE & DIVIDER ===== */
+.title-divider {
+  height: 4px;
+  width: 100px;
+  background-color: #0d6efd;
+  margin: 0 auto 0 auto; /* collé au texte */
+  border-radius: 2px;
+}
+
+/* ===== ICONES ===== */
+.service-icon {
+  font-size: 3rem;
+  color: #000;
+}
+
+/* ===== CARTES ===== */
+.service-card {
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.service-card:hover {
+  background-color: #efefef;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* ===== RÉPONSIVE ===== */
+@media (max-width: 768px) {
+  .services-banner {
+    height: 200px;
+  }
+  .service-icon {
+    font-size: 2.5rem;
+  }
+}
+
+/* Bannière portfolio */
+.portfolio-banner {
+  width: 100%;
+  height: 300px;              /* ajuste à ta maquette (300–400px) */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Trait bleu déjà utilisé sur Services */
+.title-divider {
+  height: 4px;
+  width: 100px;
+  background-color: #0d6efd;
+  border-radius: 2px;
+}
+
+/* Cards du portfolio */
+.portfolio-card {
+  border: 1px solid #dee2e6;
+  transition: all 0.25s ease;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.portfolio-card:hover {
+  background-color: #efefef;           /* fond gris au survol */
+  box-shadow: 0 8px 18px rgba(0,0,0,.12);
+  transform: translateY(-2px);
+}
+
+/* Images homogènes (même ratio) */
+.portfolio-card .card-img-top {
+  aspect-ratio: 3 / 2;      /* force 600x400 visuel */
+  object-fit: cover;
+}
+
+/* Micro-améliorations bouton */
+.portfolio-card .btn-outline-primary:hover {
+  color: #fff;
+}
+
+/* petit trait bleu sous les titres de page */
+.divider {
+  width: 260px;         /* même largeur que sur Home/Services */
+  height: 6px;
+  background: #0d6efd;
+  border-radius: 999px;
+  margin-bottom: 1.75rem;
+}
+
+/* harmonisation des cartes */
+.card-header {
+  background-color: #fff;
 }

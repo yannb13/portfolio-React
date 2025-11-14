@@ -17,6 +17,7 @@ export default function Nav() {
                         <li className="nav-item"><NavLink end to="/services" className="nav-link px-3">Services</NavLink></li>
                         <li className="nav-item"><NavLink end to="/portfolio" className="nav-link px-3">Portfolio</NavLink></li>
                         <li className="nav-item"><NavLink end to="/contact" className="nav-link px-3">Contact</NavLink></li>
+                        <li className="nav-item"><NavLink end to="/mentions-legales" className="nav-link px-3">Mentions légales</NavLink></li>
                     </ul>                
                 </div> 
             </nav>
